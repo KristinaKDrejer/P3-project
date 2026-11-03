@@ -9,7 +9,7 @@ public class PoseMatcher : MonoBehaviour
     public Text scoreText;              // optional on-screen text
 
     public float frameAspect = 640f / 480f;          // width / height of the webcam frame
-    [Range(0.5f, 1f)] public float matchThreshold = 0.9f;
+    
     public float holdSeconds = 1f;      // how long the user must hold the pose
     public bool flipX = false;          // tick if the model is seen from behind
 
@@ -54,7 +54,8 @@ public class PoseMatcher : MonoBehaviour
         {
             int a = Bones[b, 0], c = Bones[b, 1];
             if (joint[a] == null || joint[c] == null) continue;
-            if (d.kp[a * 3 + 2] < 0.5f || d.kp[c * 3 + 2] < 0.5f) continue;   // keypoint not confident
+            if (d.kp[a * 3 + 2] < receiver.keypointConfidence ||
+            d.kp[c * 3 + 2] < receiver.keypointConfidence) continue;   // keypoint not confident   // keypoint not confident
 
             // User's limb direction (x right, y up). Webcam y points down, so flip it.
             Vector2 u = new Vector2((d.kp[c * 3] - d.kp[a * 3]) * frameAspect,
@@ -77,7 +78,7 @@ public class PoseMatcher : MonoBehaviour
     void Report(float s, int bonesUsed)
     {
         score = s;
-        if (score >= matchThreshold) heldFor += Time.deltaTime; else heldFor = 0f;
+       
         matched = heldFor >= holdSeconds;
 
         if (scoreText != null)

@@ -21,7 +21,7 @@ public class YoloVideoReceiver : MonoBehaviour
     public RawImage display;
     public string currentPose = "none"; 
     public Det latestPerson;   // first detected person, read by PoseMatcher
-
+    [Range(0f, 1f)] public float keypointConfidence = 0.5f;
     UdpClient client;
     Thread thread;
     volatile bool running;
@@ -119,7 +119,7 @@ public class YoloVideoReceiver : MonoBehaviour
                 if (hasKp)
                 {
                     float x = d.kp[k * 3], y = d.kp[k * 3 + 1], c = d.kp[k * 3 + 2];
-                    vis[k] = c > 0.5f && (x > 0f || y > 0f);
+                    vis[k] = c > keypointConfidence && (x > 0f || y > 0f);
                     pts[k] = new Vector2(x * W, -y * H);   // y flipped: image is top-down
                 }
                 p.dots[k].gameObject.SetActive(vis[k]);
