@@ -7,9 +7,9 @@ public class PoseMatcher : MonoBehaviour
     public Animator targetModel;        // the 3D model (Humanoid rig) showing the pose
     public Camera viewCamera;           // the camera that looks at the model
     public Text scoreText;              // optional on-screen text
-
+    public Text timerText;
     public float frameAspect = 640f / 480f;          // width / height of the webcam frame
-    
+    [Range(0.5f, 1f)] public float matchThreshold = 0.9f;   // 0.9 = 90% match
     public float holdSeconds = 1f;      // how long the user must hold the pose
     public bool flipX = false;          // tick if the model is seen from behind
 
@@ -78,7 +78,7 @@ public class PoseMatcher : MonoBehaviour
     void Report(float s, int bonesUsed)
     {
         score = s;
-       
+        if (score >= matchThreshold) heldFor += Time.deltaTime; else heldFor = 0f;
         matched = heldFor >= holdSeconds;
 
         if (scoreText != null)
@@ -86,6 +86,13 @@ public class PoseMatcher : MonoBehaviour
             scoreText.text = bonesUsed < 4
                 ? "Step into view"
                 : $"Match: {Mathf.Clamp01(score) * 100f:0}%" + (matched ? "  - POSE MATCHED!" : "");
+
+        }
+        if (timerText != null)
+        {
+            timerText.text = (heldFor > 0f && !matched)
+                ? $"{Mathf.Max(0f, holdSeconds - heldFor):0.0}s"   // counts down
+                : "";
         }
     }
 }
