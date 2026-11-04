@@ -12,7 +12,7 @@ public class PoseMatcher : MonoBehaviour
     [Range(0.5f, 1f)] public float matchThreshold = 0.9f;   // 0.9 = 90% match
     public float holdSeconds = 1f;      // how long the user must hold the pose
     public bool flipX = false;          // tick if the model is seen from behind
-
+    public Image matchBar;   // Image with Type = Filled; fills as the pose is held
     public float score;                 // 1 = perfect match
     public bool matched;
 
@@ -81,18 +81,17 @@ public class PoseMatcher : MonoBehaviour
         if (score >= matchThreshold) heldFor += Time.deltaTime; else heldFor = 0f;
         matched = heldFor >= holdSeconds;
 
+        if (matchBar != null)
+        {
+            matchBar.fillAmount = bonesUsed < 4 ? 0f : Mathf.Clamp01(score);
+            matchBar.color = score >= matchThreshold ? Color.green : Color.yellow;
+        }
+
         if (scoreText != null)
         {
             scoreText.text = bonesUsed < 4
                 ? "Step into view"
                 : $"Match: {Mathf.Clamp01(score) * 100f:0}%" + (matched ? "  - POSE MATCHED!" : "");
-
-        }
-        if (timerText != null)
-        {
-            timerText.text = (heldFor > 0f && !matched)
-                ? $"{Mathf.Max(0f, holdSeconds - heldFor):0.0}s"   // counts down
-                : "";
         }
     }
 }
