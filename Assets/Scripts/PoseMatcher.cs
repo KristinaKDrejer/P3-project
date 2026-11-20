@@ -35,10 +35,20 @@ public class PoseMatcher : MonoBehaviour
 
     void Start()
     {
+        if (targetModel != null) SetTarget(targetModel);
+    }
+
+    public void SetTarget(Animator model)
+    {
+        targetModel = model;
+
         Map(5, HumanBodyBones.LeftUpperArm); Map(7, HumanBodyBones.LeftLowerArm); Map(9, HumanBodyBones.LeftHand);
         Map(6, HumanBodyBones.RightUpperArm); Map(8, HumanBodyBones.RightLowerArm); Map(10, HumanBodyBones.RightHand);
         Map(11, HumanBodyBones.LeftUpperLeg); Map(13, HumanBodyBones.LeftLowerLeg); Map(15, HumanBodyBones.LeftFoot);
         Map(12, HumanBodyBones.RightUpperLeg); Map(14, HumanBodyBones.RightLowerLeg); Map(16, HumanBodyBones.RightFoot);
+
+        heldFor = 0f;     // start the hold timer fresh for the new pose
+        matched = false;
     }
 
     void Map(int index, HumanBodyBones bone)
