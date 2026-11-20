@@ -1036,10 +1036,10 @@ MonoBehaviour:
   poses:
   - {fileID: 1570332497}
   - {fileID: 1624029203}
-  - {fileID: 1570332497}
-  - {fileID: 1624029203}
   delayBetweenPoses: 3
-  loop: 0
+  roundsRequired: 2
+  sceneToLoad: 
+  loadDelay: 5
   progressText: {fileID: 0}
   messageText: {fileID: 0}
 --- !u!4 &577923120
