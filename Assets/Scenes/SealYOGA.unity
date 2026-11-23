@@ -296,7 +296,7 @@ MonoBehaviour:
   feedbackText: {fileID: 451738183}
   frameAspect: 1.3333334
   matchThreshold: 0.9
-  holdSeconds: 15
+  holdSeconds: 1
   hintAngle: 20
   flipX: 0
   score: 0
@@ -1036,8 +1036,8 @@ MonoBehaviour:
   poses:
   - {fileID: 1832760203}
   delayBetweenPoses: 3
-  roundsRequired: 3
-  sceneToLoad: 
+  roundsRequired: 1
+  sceneToLoad: Menu
   loadDelay: 5
   progressText: {fileID: 0}
   messageText: {fileID: 0}
