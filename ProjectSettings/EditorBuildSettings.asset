@@ -8,6 +8,15 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 72a16030e004cea4ca95e01053d2df34
+  - enabled: 1
+    path: Assets/Scenes/CatCowYOGA.unity
+    guid: 78ede828951b46e40a0dcb03bd322843
+  - enabled: 1
+    path: Assets/Scenes/SealYOGA.unity
+    guid: d76c739fdddd2864789304096f07dfff
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
