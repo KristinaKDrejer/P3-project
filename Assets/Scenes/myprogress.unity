@@ -3225,6 +3225,7 @@ GameObject:
   - component: {fileID: 730703048}
   - component: {fileID: 730703047}
   - component: {fileID: 730703046}
+  - component: {fileID: 730703050}
   m_Layer: 5
   m_Name: Start Stretching Button
   m_TagString: Untagged
@@ -3322,7 +3323,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 730703048}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 730703050}
+        m_TargetAssemblyTypeName: SwitchScene, Assembly-CSharp
+        m_MethodName: Switch
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: StartStretchingScene
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &730703048
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3361,6 +3374,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 730703044}
   m_CullTransparentMesh: 1
+--- !u!114 &730703050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 730703044}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3233ce327fad2346971f4fdd75770e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchScene
+  MyScene: 
 --- !u!1 &766620739
 GameObject:
   m_ObjectHideFlags: 0
