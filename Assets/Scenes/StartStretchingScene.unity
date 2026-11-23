@@ -1013,6 +1013,7 @@ GameObject:
   - component: {fileID: 318822450}
   - component: {fileID: 318822449}
   - component: {fileID: 318822448}
+  - component: {fileID: 318822451}
   m_Layer: 5
   m_Name: PelvicFloorArrow
   m_TagString: Untagged
@@ -1083,7 +1084,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 318822449}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 318822451}
+        m_TargetAssemblyTypeName: SwitchScene, Assembly-CSharp
+        m_MethodName: Switch
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &318822449
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1122,6 +1135,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 318822446}
   m_CullTransparentMesh: 1
+--- !u!114 &318822451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 318822446}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3233ce327fad2346971f4fdd75770e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchScene
+  MyScene: Pelvic Floor stretches
 --- !u!1 &376769095
 GameObject:
   m_ObjectHideFlags: 0
@@ -1626,6 +1652,7 @@ GameObject:
   - component: {fileID: 532076901}
   - component: {fileID: 532076900}
   - component: {fileID: 532076902}
+  - component: {fileID: 532076903}
   m_Layer: 5
   m_Name: HipReleaseArrow
   m_TagString: Untagged
@@ -1734,7 +1761,32 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 532076900}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 532076903}
+        m_TargetAssemblyTypeName: SwitchScene, Assembly-CSharp
+        m_MethodName: Switch
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Hip Stretches
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &532076903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 532076898}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3233ce327fad2346971f4fdd75770e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchScene
+  MyScene: 
 --- !u!1 &535191449
 GameObject:
   m_ObjectHideFlags: 0
@@ -5967,6 +6019,7 @@ GameObject:
   - component: {fileID: 1887565612}
   - component: {fileID: 1887565611}
   - component: {fileID: 1887565610}
+  - component: {fileID: 1887565613}
   m_Layer: 5
   m_Name: BellyStretchesArrow
   m_TagString: Untagged
@@ -6037,7 +6090,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1887565611}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1887565613}
+        m_TargetAssemblyTypeName: SwitchScene, Assembly-CSharp
+        m_MethodName: Switch
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Belly Stretch
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1887565611
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6076,6 +6141,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1887565608}
   m_CullTransparentMesh: 1
+--- !u!114 &1887565613
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1887565608}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3233ce327fad2346971f4fdd75770e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchScene
+  MyScene: 
 --- !u!1 &2008932167
 GameObject:
   m_ObjectHideFlags: 0
@@ -6184,6 +6262,7 @@ GameObject:
   - component: {fileID: 2036707928}
   - component: {fileID: 2036707927}
   - component: {fileID: 2036707926}
+  - component: {fileID: 2036707929}
   m_Layer: 5
   m_Name: LowerBackArrow
   m_TagString: Untagged
@@ -6254,7 +6333,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2036707927}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2036707929}
+        m_TargetAssemblyTypeName: SwitchScene, Assembly-CSharp
+        m_MethodName: Switch
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Lower back Stretches
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2036707927
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6293,6 +6384,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2036707924}
   m_CullTransparentMesh: 1
+--- !u!114 &2036707929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2036707924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3233ce327fad2346971f4fdd75770e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchScene
+  MyScene: 
 --- !u!1 &2058515844
 GameObject:
   m_ObjectHideFlags: 0
