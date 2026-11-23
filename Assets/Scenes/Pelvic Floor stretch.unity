@@ -3692,6 +3692,7 @@ GameObject:
   - component: {fileID: 875803346}
   - component: {fileID: 875803345}
   - component: {fileID: 875803344}
+  - component: {fileID: 875803348}
   m_Layer: 5
   m_Name: My progress Button
   m_TagString: Untagged
@@ -3789,7 +3790,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 875803346}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 875803348}
+        m_TargetAssemblyTypeName: SwitchScene, Assembly-CSharp
+        m_MethodName: Switch
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: myprogress
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &875803346
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3828,6 +3841,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 875803342}
   m_CullTransparentMesh: 1
+--- !u!114 &875803348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 875803342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3233ce327fad2346971f4fdd75770e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchScene
+  MyScene: 
 --- !u!1 &935505642
 GameObject:
   m_ObjectHideFlags: 0
@@ -7349,6 +7375,7 @@ GameObject:
   - component: {fileID: 1745323409}
   - component: {fileID: 1745323408}
   - component: {fileID: 1745323407}
+  - component: {fileID: 1745323411}
   m_Layer: 5
   m_Name: Home Button
   m_TagString: Untagged
@@ -7446,7 +7473,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1745323409}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1745323411}
+        m_TargetAssemblyTypeName: SwitchScene, Assembly-CSharp
+        m_MethodName: Switch
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: Menu
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1745323409
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7485,6 +7524,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1745323405}
   m_CullTransparentMesh: 1
+--- !u!114 &1745323411
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1745323405}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3233ce327fad2346971f4fdd75770e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchScene
+  MyScene: 
 --- !u!1 &1804569440
 GameObject:
   m_ObjectHideFlags: 0
@@ -8857,6 +8909,7 @@ GameObject:
   - component: {fileID: 2047892567}
   - component: {fileID: 2047892566}
   - component: {fileID: 2047892565}
+  - component: {fileID: 2047892568}
   m_Layer: 5
   m_Name: Start session button
   m_TagString: Untagged
@@ -8928,7 +8981,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2047892566}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 2047892568}
+        m_TargetAssemblyTypeName: SwitchScene, Assembly-CSharp
+        m_MethodName: Switch
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: ButterflyYOGA
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2047892566
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8967,6 +9032,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2047892563}
   m_CullTransparentMesh: 1
+--- !u!114 &2047892568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2047892563}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3233ce327fad2346971f4fdd75770e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SwitchScene
+  MyScene: 
 --- !u!1 &2061065608
 GameObject:
   m_ObjectHideFlags: 0
