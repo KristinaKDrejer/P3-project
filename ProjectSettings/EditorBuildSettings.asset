@@ -5,7 +5,7 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
@@ -16,7 +16,31 @@ EditorBuildSettings:
     guid: 78ede828951b46e40a0dcb03bd322843
   - enabled: 1
     path: Assets/Scenes/SealYOGA.unity
-    guid: d76c739fdddd2864789304096f07dfff
+    guid: 5d3009ef239f99e4081711fdd14743b8
+  - enabled: 1
+    path: Assets/Scenes/HipFlexYOGA.unity
+    guid: e5ed93110712a904e975e4f619b7a39a
+  - enabled: 1
+    path: Assets/Scenes/ButterflyYOGA.unity
+    guid: 914ddd4d626ea8344b7b7b4523f3354d
+  - enabled: 1
+    path: Assets/Scenes/Figure4YOGA.unity
+    guid: 4febcf3e4e828ee4193f637ef51fc88d
+  - enabled: 1
+    path: Assets/Scenes/Belly Stretch.unity
+    guid: bb80ba856067b6949bc41debbb58c4f6
+  - enabled: 1
+    path: Assets/Scenes/Hip Stretches.unity
+    guid: c23f9eb8b79395941a1c25de3771c47e
+  - enabled: 1
+    path: Assets/Scenes/Lower back Stretches.unity
+    guid: 9106a75ecbfae7447a800ab7adb6dceb
+  - enabled: 1
+    path: Assets/Scenes/Pelvic Floor stretch.unity
+    guid: a385f86e8dab3f04593d805564ddc40c
+  - enabled: 1
+    path: Assets/Scenes/myprogress.unity
+    guid: 303e3e696ba0efa428c08d7f135c7783
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
