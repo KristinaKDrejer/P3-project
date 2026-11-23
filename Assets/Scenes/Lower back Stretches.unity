@@ -791,7 +791,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 71646fc2afe49dd439018fe8a58b1ddd, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 12bd3da742eb54542bea51fc4824057c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -3583,7 +3583,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &783830454
 RectTransform:
   m_ObjectHideFlags: 0
@@ -4623,7 +4623,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: ab3ac6d4d21e5a54b9584ca35c139360, type: 3}
+  m_Sprite: {fileID: 21300000, guid: ffeae1feae532a34abeeb8c492604c70, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7179,7 +7179,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: d1287f0a5d7e89c4b8ca73612735a057, type: 3}
+  m_Sprite: {fileID: 0}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -7528,7 +7528,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: d16ba856d10a427459b3bdec71ab222f, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 093a295e8b22e14458da4a6d9632aa10, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
