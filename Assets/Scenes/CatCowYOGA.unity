@@ -1345,8 +1345,6 @@ MonoBehaviour:
   poses:
   - {fileID: 1570332497}
   - {fileID: 1624029203}
-  - {fileID: 1570332497}
-  - {fileID: 1624029203}
   delayBetweenPoses: 3
   roundsRequired: 3
   sceneToLoad: 
