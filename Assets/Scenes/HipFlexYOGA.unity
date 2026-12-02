@@ -213,14 +213,19 @@ MonoBehaviour:
   targetModel: {fileID: 336262609}
   viewCamera: {fileID: 330585545}
   scoreText: {fileID: 1965259802}
-  holdTimerText: {fileID: 581677836}
   matchBar: {fileID: 387372350}
+  holdTimerText: {fileID: 581677836}
   feedbackText: {fileID: 451738183}
   frameAspect: 1.3333334
   matchThreshold: 0.9
-  holdSeconds: 3
-  hintAngle: 20
+  holdSeconds: 15
   flipX: 0
+  hintAngle: 20
+  fixedAngle: 12
+  giveUpSeconds: 10
+  lostGrace: 1
+  smoothTime: 0.35
+  userPerspective: 0
   score: 0
   matched: 0
 --- !u!4 &146308028
