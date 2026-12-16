@@ -89,6 +89,7 @@ public class YoloVideoReceiver : MonoBehaviour
         }
         tex.LoadImage(jpg);
 
+        display.uvRect = new Rect(1, 0, -1, 1);
         // Draw the skeletons and read the pose
         var frame = JsonUtility.FromJson<DetFrame>(json);
         DrawPeople(frame);
@@ -120,7 +121,7 @@ public class YoloVideoReceiver : MonoBehaviour
                 {
                     float x = d.kp[k * 3], y = d.kp[k * 3 + 1], c = d.kp[k * 3 + 2];
                     vis[k] = c > keypointConfidence && (x > 0f || y > 0f);
-                    pts[k] = new Vector2(x * W, -y * H);   // y flipped: image is top-down
+                    pts[k] = new Vector2((1 - x) * W, -y * H);   // y flipped: image is top-down
                 }
                 p.dots[k].gameObject.SetActive(vis[k]);
                 p.dots[k].anchoredPosition = pts[k];
@@ -142,7 +143,7 @@ public class YoloVideoReceiver : MonoBehaviour
 
             // Label above the person's bounding box
             var lrt = p.label.rectTransform;
-            lrt.anchoredPosition = new Vector2((d.cx - d.w / 2f) * W, -(d.cy - d.h / 2f) * H);
+            lrt.anchoredPosition = new Vector2((1f - d.cx - d.w / 2f) * W, -(d.cy - d.h / 2f) * H);
             p.label.text = $"#{d.id}  {d.pose}";
         }
         for (int i = dets.Length; i < people.Count; i++)

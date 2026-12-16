@@ -218,8 +218,8 @@ MonoBehaviour:
   feedbackText: {fileID: 451738183}
   frameAspect: 1.3333334
   matchThreshold: 0.9
-  holdSeconds: 15
-  flipX: 0
+  holdSeconds: 3
+  flipX: 1
   hintAngle: 20
   fixedAngle: 12
   giveUpSeconds: 10
